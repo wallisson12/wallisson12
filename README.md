@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Wallisson - Backend Developer | Engenharia Eletrônica" width="100%">
+<img src="readme-kit/assets/header.svg" alt="Wallisson - Backend Developer | Engenharia Eletrônica" width="100%">
 
 <div align="center">
 
@@ -8,13 +8,13 @@
 
 <br>
 
-<img src="assets/bridge.svg" alt="API enviando dados para uma placa ESP32" width="100%">
+<img src="readme-kit/assets/bridge.svg" alt="API enviando dados para uma placa ESP32" width="100%">
 
 </div>
 
 <br>
 
-<img src="assets/sobre.svg" alt="Sobre mim" width="100%">
+<img src="readme-kit/assets/sobre.svg" alt="Sobre mim" width="100%">
 
 Desenvolvedor Backend com mais de **3 anos de experiência profissional**, atuando em aplicações e arquiteturas de sistemas web. Possuo formação técnica em **Desenvolvimento de Sistemas** e atualmente sou graduando em **Engenharia Eletrônica** pela Universidade Federal de Sergipe (UFS).
 
@@ -26,7 +26,7 @@ Também tenho interesse na integração entre software e hardware, especialmente
 
 <br>
 
-<img src="assets/tecnologias.svg" alt="Tecnologias e ferramentas" width="100%">
+<img src="readme-kit/assets/tecnologias.svg" alt="Tecnologias e ferramentas" width="100%">
 
 ### Backend Development
 
@@ -71,13 +71,13 @@ Também tenho interesse na integração entre software e hardware, especialmente
 
 <br>
 
-<img src="assets/projetos.svg" alt="Projetos em destaque" width="100%">
+<img src="readme-kit/assets/projetos.svg" alt="Projetos em destaque" width="100%">
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/taskyflow.svg" alt="Arquitetura do TaskyFlow" width="100%">
+<img src="readme-kit/assets/taskyflow.svg" alt="Arquitetura do TaskyFlow" width="100%">
 
 <div align="center">
 
@@ -108,7 +108,7 @@ Aplicação web para gerenciamento de usuários e tarefas, com foco na organiza�
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/games.svg" alt="Cena de jogo feita em Unity" width="100%">
+<img src="readme-kit/assets/games.svg" alt="Cena de jogo feita em Unity" width="100%">
 
 <div align="center">
 
@@ -140,7 +140,7 @@ Projetos pessoais de desenvolvimento de jogos, explorando programação, mecâni
 
 <br>
 
-<img src="assets/formacao.svg" alt="Formação" width="100%">
+<img src="readme-kit/assets/formacao.svg" alt="Formação" width="100%">
 
 **Universidade Federal de Sergipe (UFS)**
 
@@ -155,4 +155,4 @@ Curso Técnico em Desenvolvimento de Sistemas.
 - Curso de Certificação Oracle Cloud Infrastructure (OCI).
 
 <br>
-<img src="assets/footer.svg" alt="void loop() { code(); build(); repeat(); }" width="100%">
+<img src="readme-kit/assets/footer.svg" alt="void loop() { code(); build(); repeat(); }" width="100%">
