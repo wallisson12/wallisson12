@@ -1,88 +1,142 @@
-![Banner Wallisson](https://capsule-render.vercel.app/api?type=waving&height=190&color=0:071521,50:102C3A,100:00D1C1&text=WALLISSON&fontColor=EAFBFF&fontSize=55&fontAlignY=38&desc=BACKEND%20DEVELOPER%20%7C%20ENGENHARIA%20ELETRONICA&descSize=15&descAlignY=60)
+![Banner Wallisson](https://capsule-render.vercel.app/api?type=waving&height=200&color=0:071D16,45:145A32,100:39D98A&text=WALLISSON&fontColor=E8FFF1&fontSize=55&fontAlignY=38&desc=BACKEND%20DEVELOPER%20%7C%20ENGENHARIA%20ELETRONICA&descSize=15&descAlignY=60&animation=fadeIn)
+
+<div align="center">
+
+### SOFTWARE • HARDWARE
 
 **Desenvolvimento Backend • Arquitetura de Software • Engenharia Eletrônica**
 
----
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-145A32?style=for-the-badge&logo=linkedin&logoColor=E8FFF1)](https://www.linkedin.com/in/wallissonjesus/)
+[![GitHub](https://img.shields.io/badge/GITHUB-0B1F17?style=for-the-badge&logo=github&logoColor=39D98A)](https://github.com/wallisson12)
+[![Email](https://img.shields.io/badge/EMAIL-1B4332?style=for-the-badge&logo=gmail&logoColor=E8FFF1)](mailto:wallisson_wjc@outlook.com.br)
 
-## SOBRE MIM
-
-Desenvolvedor Backend com mais de **3 anos de experiência profissional**, atuando em aplicações e arquiteturas de sistemas web. Com Formação Técnica em **Desenvolvimento de Sistemas**, atualmente graduando em **Engenharia Eletrônica** pela Universidade Federal de Sergipe (UFS).
-
-Experiência profissional no desenvolvimento de APIs RESTful, com integração em sistemas. Além de, otimização e performance em consultas SQL com bancos de dados relacionais como MySQL e PostgreSQL.
-
-Atuando com refatoração de código legado, implementação de regras de negócio complexas e melhoria contínua de sistemas, sempre focando em escalabilidade e manutenção. Aplicando princípios  SOLID, Clean Code e Clean Architecture, buscando sempre um código limpo e reutilizável.
-
-Desenvolvendo integração entre software e hardware, especialmente em eletrônica, programação de microcontroladores e sistemas embarcados com Arduino e ESP32.
+</div>
 
 ---
 
-## TECNOLOGIAS E FERRAMENTAS
+![Sobre mim](https://capsule-render.vercel.app/api?type=rect&height=45&color=0B1F17&text=01%20%2F%2F%20SOBRE%20MIM&fontColor=39D98A&fontSize=20&fontAlign=10)
+
+Desenvolvedor Backend com mais de **3 anos de experiência profissional**, atuando em aplicações e arquiteturas de sistemas web. Possuo formação técnica em **Desenvolvimento de Sistemas** e atualmente sou graduando em **Engenharia Eletrônica** pela Universidade Federal de Sergipe (UFS).
+
+Experiência profissional no desenvolvimento de APIs RESTful e integração entre sistemas, além de otimização e melhoria de performance em consultas SQL com bancos de dados relacionais, como MySQL e PostgreSQL.
+
+Atuo com refatoração de código legado, implementação de regras de negócio e melhoria contínua de sistemas, aplicando princípios **SOLID, Clean Code e Clean Architecture**, com foco em manutenibilidade, organização e qualidade de software.
+
+Também tenho interesse na integração entre software e hardware, especialmente em eletrônica, programação de microcontroladores e sistemas embarcados com **Arduino e ESP32**.
+
+---
+
+![Tecnologias](https://capsule-render.vercel.app/api?type=rect&height=45&color=0B1F17&text=02%20%2F%2F%20TECNOLOGIAS%20E%20FERRAMENTAS&fontColor=39D98A&fontSize=20&fontAlign=10)
 
 ### Backend Development
 
-![PHP](https://img.shields.io/badge/PHP-00D1C1?style=flat-square&logo=php&logoColor=071521)
-![Java](https://img.shields.io/badge/Java-00D1C1?style=flat-square&logo=openjdk&logoColor=071521)
-![Laravel](https://img.shields.io/badge/Laravel-00D1C1?style=flat-square&logo=laravel&logoColor=071521)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-00D1C1?style=flat-square&logo=springboot&logoColor=071521)
-![C#](https://img.shields.io/badge/C%23-00D1C1?style=flat-square&logo=csharp&logoColor=071521)
-![.NET](https://img.shields.io/badge/.NET-00D1C1?style=flat-square&logo=dotnet&logoColor=071521)
+![PHP](https://img.shields.io/badge/PHP-145A32?style=for-the-badge&logo=php&logoColor=E8FFF1)
+![Java](https://img.shields.io/badge/Java-145A32?style=for-the-badge&logo=openjdk&logoColor=E8FFF1)
+![Laravel](https://img.shields.io/badge/Laravel-145A32?style=for-the-badge&logo=laravel&logoColor=E8FFF1)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-145A32?style=for-the-badge&logo=springboot&logoColor=E8FFF1)
+![C Sharp](https://img.shields.io/badge/C%23-145A32?style=for-the-badge&logo=csharp&logoColor=E8FFF1)
+![.NET](https://img.shields.io/badge/.NET-145A32?style=for-the-badge&logo=dotnet&logoColor=E8FFF1)
 
 ### Banco de Dados
 
-![MySQL](https://img.shields.io/badge/MySQL-38BDF8?style=flat-square&logo=mysql&logoColor=071521)
-![SQL Server](https://img.shields.io/badge/SQL_Server-38BDF8?style=flat-square&logo=microsoftsqlserver&logoColor=071521)
-![Oracle](https://img.shields.io/badge/Oracle-38BDF8?style=flat-square&logo=oracle&logoColor=071521)
+![MySQL](https://img.shields.io/badge/MySQL-1B4332?style=for-the-badge&logo=mysql&logoColor=39D98A)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1B4332?style=for-the-badge&logo=postgresql&logoColor=39D98A)
+![SQL Server](https://img.shields.io/badge/SQL_Server-1B4332?style=for-the-badge&logo=microsoftsqlserver&logoColor=39D98A)
+![Oracle](https://img.shields.io/badge/Oracle-1B4332?style=for-the-badge&logo=oracle&logoColor=39D98A)
 
 ### Arquitetura e Ferramentas
 
-![REST APIs](https://img.shields.io/badge/REST_APIs-00D1C1?style=flat-square)
-![MVC](https://img.shields.io/badge/MVC-00D1C1?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-00D1C1?style=flat-square&logo=docker&logoColor=071521)
-![Git](https://img.shields.io/badge/Git-00D1C1?style=flat-square&logo=git&logoColor=071521)
-![Composer](https://img.shields.io/badge/Composer-00D1C1?style=flat-square&logo=composer&logoColor=071521)
-![Apache](https://img.shields.io/badge/Apache-00D1C1?style=flat-square&logo=apache&logoColor=071521)
+![REST APIs](https://img.shields.io/badge/REST_APIs-145A32?style=for-the-badge)
+![MVC](https://img.shields.io/badge/MVC-145A32?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-145A32?style=for-the-badge&logo=docker&logoColor=E8FFF1)
+![Git](https://img.shields.io/badge/Git-145A32?style=for-the-badge&logo=git&logoColor=E8FFF1)
+![Composer](https://img.shields.io/badge/Composer-145A32?style=for-the-badge&logo=composer&logoColor=E8FFF1)
+![Apache](https://img.shields.io/badge/Apache-145A32?style=for-the-badge&logo=apache&logoColor=E8FFF1)
 
 ### Frontend Development
 
-![JavaScript](https://img.shields.io/badge/JavaScript-38BDF8?style=flat-square&logo=javascript&logoColor=071521)
-![jQuery](https://img.shields.io/badge/jQuery-38BDF8?style=flat-square&logo=jquery&logoColor=071521)
-![HTML5](https://img.shields.io/badge/HTML5-38BDF8?style=flat-square&logo=html5&logoColor=071521)
-![CSS3](https://img.shields.io/badge/CSS3-38BDF8?style=flat-square&logo=css3&logoColor=071521)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwindcss&logoColor=071521)
+![JavaScript](https://img.shields.io/badge/JavaScript-1B4332?style=for-the-badge&logo=javascript&logoColor=39D98A)
+![jQuery](https://img.shields.io/badge/jQuery-1B4332?style=for-the-badge&logo=jquery&logoColor=39D98A)
+![HTML5](https://img.shields.io/badge/HTML5-1B4332?style=for-the-badge&logo=html5&logoColor=39D98A)
+![CSS3](https://img.shields.io/badge/CSS3-1B4332?style=for-the-badge&logo=css3&logoColor=39D98A)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1B4332?style=for-the-badge&logo=tailwindcss&logoColor=39D98A)
 
-### Eletrônica e Desenvolvimento de Jogos
+### Eletrônica, Programação e Jogos
 
-![Eletrônica](https://img.shields.io/badge/Engenharia_Eletrônica-102C3A?style=flat-square&logo=arduino&logoColor=00D1C1)
-![Unity](https://img.shields.io/badge/Unity-D5E5EC?style=flat-square&logo=unity&logoColor=071521)
-![C#](https://img.shields.io/badge/C%23-D5E5EC?style=flat-square&logo=csharp&logoColor=071521)
+![C](https://img.shields.io/badge/C-0B1F17?style=for-the-badge&logo=c&logoColor=39D98A)
+![C++](https://img.shields.io/badge/C%2B%2B-0B1F17?style=for-the-badge&logo=cplusplus&logoColor=39D98A)
+![Arduino](https://img.shields.io/badge/Arduino-0B1F17?style=for-the-badge&logo=arduino&logoColor=39D98A)
+![ESP32](https://img.shields.io/badge/ESP32-0B1F17?style=for-the-badge&logo=espressif&logoColor=39D98A)
+![Unity](https://img.shields.io/badge/Unity-0B1F17?style=for-the-badge&logo=unity&logoColor=E8FFF1)
 
 ---
 
-## PROJETOS EM DESTAQUE
+![Projetos](https://capsule-render.vercel.app/api?type=rect&height=45&color=0B1F17&text=04%20%2F%2F%20PROJETOS%20EM%20DESTAQUE&fontColor=39D98A&fontSize=20)
 
-### [TaskyFlow — Gerenciador de Tarefas](https://github.com/wallisson12/GerenciadorTarefas)
+<table>
+<tr>
+<td width="50%" valign="top" bgcolor="#0B1F17">
 
-**PHP 7 • MySQL • JavaScript • MVC • Docker**
+<div align="center">
+
+### TaskyFlow
+
+![PHP](https://img.shields.io/badge/PHP-145A32?style=flat-square&logo=php&logoColor=E8FFF1)
+![MySQL](https://img.shields.io/badge/MySQL-145A32?style=flat-square&logo=mysql&logoColor=E8FFF1)
+![Docker](https://img.shields.io/badge/Docker-145A32?style=flat-square&logo=docker&logoColor=E8FFF1)
+
+</div>
+
+**Sistema de Gerenciamento de Tarefas**
 
 Aplicação web para gerenciamento de usuários e tarefas, com foco na organização do código e separação de responsabilidades.
 
-- Estrutura baseada no padrão MVC.
-- Organização em camadas Service, DAO e Middleware.
+- Arquitetura baseada em MVC.
+- Camadas Service, DAO e Middleware.
 - Autenticação e operações CRUD.
 - Integração entre frontend e backend.
 - Ambiente de desenvolvimento com Docker.
 
+<div align="center">
+
+[![Ver repositório](https://img.shields.io/badge/VER_PROJETO-39D98A?style=for-the-badge&logo=github&logoColor=071D16)](https://github.com/wallisson12/GerenciadorTarefas)
+
+</div>
+
+</td>
+<td width="50%" valign="top" bgcolor="#102C20">
+
+<div align="center">
+
 ### Desenvolvimento de Jogos
 
-**C# • Unity**
+![C Sharp](https://img.shields.io/badge/C%23-145A32?style=flat-square&logo=csharp&logoColor=E8FFF1)
+![Unity](https://img.shields.io/badge/Unity-145A32?style=flat-square&logo=unity&logoColor=E8FFF1)
 
-Projetos pessoais envolvendo programação de jogos, mecânicas, lógica de jogo, organização de código e efeitos visuais.
+</div>
 
-[Explorar todos os projetos no GitHub](https://github.com/wallisson12?tab=repositories)
+**Projetos com Unity e C#**
+
+Projetos pessoais de desenvolvimento de jogos, explorando programação, mecânicas, lógica de jogo, organização de código e efeitos visuais.
+
+- Desenvolvimento de mecânicas e sistemas de jogo.
+- Programação com C#.
+- Implementação de funcionalidades e interações.
+- Exploração de efeitos visuais e experiência do jogador.
+
+<div align="center">
+
+[![Ver projetos](https://img.shields.io/badge/VER_PROJETOS-39D98A?style=for-the-badge&logo=github&logoColor=071D16)](https://github.com/wallisson12?tab=repositories)
+
+</div>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## FORMAÇÃO
+![Formação](https://capsule-render.vercel.app/api?type=rect&height=45&color=0B1F17&text=05%20%2F%2F%20FORMACAO&fontColor=39D98A&fontSize=20&fontAlign=10)
 
 **Universidade Federal de Sergipe (UFS)**
 
@@ -98,19 +152,20 @@ Curso Técnico em Desenvolvimento de Sistemas.
 
 ---
 
-## ESTATÍSTICAS DO GITHUB
+![GitHub](https://capsule-render.vercel.app/api?type=rect&height=45&color=0B1F17&text=06%20%2F%2F%20ESTATISTICAS%20DO%20GITHUB&fontColor=39D98A&fontSize=20&fontAlign=10)
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=wallisson12&show_icons=true&hide_border=true&bg_color=071521&title_color=00D1C1&icon_color=38BDF8&text_color=D5E5EC)
+<div align="center">
 
-![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=wallisson12&layout=compact&hide_border=true&bg_color=071521&title_color=00D1C1&text_color=D5E5EC)
+![Estatísticas](https://github-readme-stats.vercel.app/api?username=wallisson12&show_icons=true&hide_border=true&bg_color=0B1F17&title_color=39D98A&icon_color=52E0A0&text_color=E8FFF1)
 
-![Atividade no GitHub](https://github-readme-activity-graph.vercel.app/graph?username=wallisson12&bg_color=071521&color=D5E5EC&line=00D1C1&point=38BDF8&area=true&hide_border=true)
+![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=wallisson12&layout=compact&hide_border=true&bg_color=0B1F17&title_color=39D98A&text_color=E8FFF1)
+
+![Atividade](https://github-readme-activity-graph.vercel.app/graph?username=wallisson12&bg_color=0B1F17&color=E8FFF1&line=39D98A&point=52E0A0&area=true&hide_border=true)
+
+</div>
 
 ---
 
-## CONECTE-SE
+![Rodapé](https://capsule-render.vercel.app/api?type=waving&color=0:39D98A,50:145A32,100:071D16&height=110&section=footer)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-00D1C1?style=for-the-badge&logo=linkedin&logoColor=071521)](https://www.linkedin.com/in/wallissonjesus/)
-[![GitHub](https://img.shields.io/badge/GitHub-102C3A?style=for-the-badge&logo=github&logoColor=00D1C1)](https://github.com/wallisson12)
-
-![Rodapé](https://capsule-render.vercel.app/api?type=waving&color=0:00D1C1,100:071521&height=100&section=footer)
+</div>
