@@ -1,4 +1,4 @@
-<img src="readme-kit/assets/header.svg" alt="Wallisson - Backend Developer | Engenharia Eletrônica" width="100%">
+<img src="readme-kit/assets/header-C-final.svg" alt="Wallisson - Backend Developer | Engenharia Eletrônica" width="100%">
 
 <div align="center">
 
