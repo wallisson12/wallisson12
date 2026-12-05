@@ -130,7 +130,7 @@ Projetos pessoais de desenvolvimento de jogos, explorando programação, mecâni
 
 <div align="center">
 
-[![Ver projetos](https://img.shields.io/badge/VER_PROJETOS-39D98A?style=for-the-badge&logo=github&logoColor=071D16)](https://github.com/wallisson12?tab=repositories)
+[![Ver projetos](https://img.shields.io/badge/VER_PROJETOS-39D98A?style=for-the-badge&logo=itchdotio&logoColor=071D16)](https://wallisson-de-jesus.itch.io/)
 
 </div>
 
