@@ -155,19 +155,4 @@ Curso Técnico em Desenvolvimento de Sistemas.
 - Curso de Certificação Oracle Cloud Infrastructure (OCI).
 
 <br>
-
-<img src="assets/github.svg" alt="Estatísticas do GitHub" width="100%">
-
-<div align="center">
-
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=wallisson12&show_icons=true&hide_border=true&bg_color=0B1F17&title_color=39D98A&icon_color=52E0A0&text_color=E8FFF1)
-
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=wallisson12&layout=compact&hide_border=true&bg_color=0B1F17&title_color=39D98A&text_color=E8FFF1)
-
-![Atividade](https://github-readme-activity-graph.vercel.app/graph?username=wallisson12&bg_color=0B1F17&color=E8FFF1&line=39D98A&point=52E0A0&area=true&hide_border=true)
-
-</div>
-
-<br>
-
 <img src="assets/footer.svg" alt="void loop() { code(); build(); repeat(); }" width="100%">
