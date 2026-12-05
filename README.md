@@ -1,20 +1,20 @@
-![Banner Wallisson](https://capsule-render.vercel.app/api?type=waving&height=200&color=0:071D16,45:145A32,100:39D98A&text=WALLISSON&fontColor=E8FFF1&fontSize=55&fontAlignY=38&desc=BACKEND%20DEVELOPER%20%7C%20ENGENHARIA%20ELETRONICA&descSize=15&descAlignY=60&animation=fadeIn)
+<img src="assets/header.svg" alt="Wallisson - Backend Developer | Engenharia Eletrônica" width="100%">
 
 <div align="center">
-
-### SOFTWARE • HARDWARE
-
-**Desenvolvimento Backend • Arquitetura de Software • Engenharia Eletrônica**
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-145A32?style=for-the-badge&logo=linkedin&logoColor=E8FFF1)](https://www.linkedin.com/in/wallissonjesus/)
 [![GitHub](https://img.shields.io/badge/GITHUB-0B1F17?style=for-the-badge&logo=github&logoColor=39D98A)](https://github.com/wallisson12)
 [![Email](https://img.shields.io/badge/EMAIL-1B4332?style=for-the-badge&logo=gmail&logoColor=E8FFF1)](mailto:wallisson_wjc@outlook.com.br)
 
+<br>
+
+<img src="assets/bridge.svg" alt="API enviando dados para uma placa ESP32" width="100%">
+
 </div>
 
----
+<br>
 
-![Sobre mim](https://capsule-render.vercel.app/api?type=rect&height=45&color=0B1F17&text=01%20%2F%2F%20SOBRE%20MIM&fontColor=39D98A&fontSize=20&fontAlign=10)
+<img src="assets/sobre.svg" alt="Sobre mim" width="100%">
 
 Desenvolvedor Backend com mais de **3 anos de experiência profissional**, atuando em aplicações e arquiteturas de sistemas web. Possuo formação técnica em **Desenvolvimento de Sistemas** e atualmente sou graduando em **Engenharia Eletrônica** pela Universidade Federal de Sergipe (UFS).
 
@@ -24,9 +24,9 @@ Atuo com refatoração de código legado, implementação de regras de negócio 
 
 Também tenho interesse na integração entre software e hardware, especialmente em eletrônica, programação de microcontroladores e sistemas embarcados com **Arduino e ESP32**.
 
----
+<br>
 
-![Tecnologias](https://capsule-render.vercel.app/api?type=rect&height=45&color=0B1F17&text=02%20%2F%2F%20TECNOLOGIAS%20E%20FERRAMENTAS&fontColor=39D98A&fontSize=20&fontAlign=10)
+<img src="assets/tecnologias.svg" alt="Tecnologias e ferramentas" width="100%">
 
 ### Backend Development
 
@@ -69,13 +69,15 @@ Também tenho interesse na integração entre software e hardware, especialmente
 ![ESP32](https://img.shields.io/badge/ESP32-0B1F17?style=for-the-badge&logo=espressif&logoColor=39D98A)
 ![Unity](https://img.shields.io/badge/Unity-0B1F17?style=for-the-badge&logo=unity&logoColor=E8FFF1)
 
----
+<br>
 
-![Projetos](https://capsule-render.vercel.app/api?type=rect&height=45&color=0B1F17&text=04%20%2F%2F%20PROJETOS%20EM%20DESTAQUE&fontColor=39D98A&fontSize=20)
+<img src="assets/projetos.svg" alt="Projetos em destaque" width="100%">
 
 <table>
 <tr>
-<td width="50%" valign="top" bgcolor="#0B1F17">
+<td width="50%" valign="top">
+
+<img src="assets/taskyflow.svg" alt="Arquitetura do TaskyFlow" width="100%">
 
 <div align="center">
 
@@ -104,7 +106,9 @@ Aplicação web para gerenciamento de usuários e tarefas, com foco na organiza�
 </div>
 
 </td>
-<td width="50%" valign="top" bgcolor="#102C20">
+<td width="50%" valign="top">
+
+<img src="assets/games.svg" alt="Cena de jogo feita em Unity" width="100%">
 
 <div align="center">
 
@@ -134,9 +138,9 @@ Projetos pessoais de desenvolvimento de jogos, explorando programação, mecâni
 </tr>
 </table>
 
----
+<br>
 
-![Formação](https://capsule-render.vercel.app/api?type=rect&height=45&color=0B1F17&text=05%20%2F%2F%20FORMACAO&fontColor=39D98A&fontSize=20&fontAlign=10)
+<img src="assets/formacao.svg" alt="Formação" width="100%">
 
 **Universidade Federal de Sergipe (UFS)**
 
@@ -150,22 +154,5 @@ Curso Técnico em Desenvolvimento de Sistemas.
 
 - Curso de Certificação Oracle Cloud Infrastructure (OCI).
 
----
-
-![GitHub](https://capsule-render.vercel.app/api?type=rect&height=45&color=0B1F17&text=06%20%2F%2F%20ESTATISTICAS%20DO%20GITHUB&fontColor=39D98A&fontSize=20&fontAlign=10)
-
-<div align="center">
-
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=wallisson12&show_icons=true&hide_border=true&bg_color=0B1F17&title_color=39D98A&icon_color=52E0A0&text_color=E8FFF1)
-
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=wallisson12&layout=compact&hide_border=true&bg_color=0B1F17&title_color=39D98A&text_color=E8FFF1)
-
-![Atividade](https://github-readme-activity-graph.vercel.app/graph?username=wallisson12&bg_color=0B1F17&color=E8FFF1&line=39D98A&point=52E0A0&area=true&hide_border=true)
-
-</div>
-
----
-
-![Rodapé](https://capsule-render.vercel.app/api?type=waving&color=0:39D98A,50:145A32,100:071D16&height=110&section=footer)
-
-</div>
+<br>
+<img src="assets/footer.svg" alt="void loop() { code(); build(); repeat(); }" width="100%">
