@@ -6,15 +6,13 @@
 
 ## SOBRE MIM
 
-Sou desenvolvedor de software com experiência profissional em desenvolvimento de aplicações web, integração de sistemas, implementação de regras de negócio e otimização de bancos de dados.
+Desenvolvedor Backend com mais de **3 anos de experiência profissional**, atuando em aplicações e arquiteturas de sistemas web. Com Formação Técnica em **Desenvolvimento de Sistemas**, atualmente graduando em **Engenharia Eletrônica** pela Universidade Federal de Sergipe (UFS).
 
-Possuo formação técnica em **Desenvolvimento de Sistemas** e atualmente curso **Engenharia Eletrônica na Universidade Federal de Sergipe (UFS)**.
+Experiência profissional no desenvolvimento de APIs RESTful, com integração em sistemas. Além de, otimização e performance em consultas SQL com bancos de dados relacionais como MySQL e PostgreSQL.
 
-Minha experiência profissional é concentrada em desenvolvimento backend com **PHP**, trabalhando com manutenção e evolução de sistemas, refatoração de código legado, integração de funcionalidades e otimização de consultas SQL.
+Atuando com refatoração de código legado, implementação de regras de negócio complexas e melhoria contínua de sistemas, sempre focando em escalabilidade e manutenção. Aplicando princípios  SOLID, Clean Code e Clean Architecture, buscando sempre um código limpo e reutilizável.
 
-Atualmente, estou aprofundando meus conhecimentos em **Java e Spring Boot**, buscando ampliar minha atuação em desenvolvimento backend e arquitetura de software.
-
-Também tenho interesse na integração entre software e hardware, especialmente em eletrônica, programação de microcontroladores e sistemas embarcados.
+Desenvolvendo integração entre software e hardware, especialmente em eletrônica, programação de microcontroladores e sistemas embarcados com Arduino e ESP32.
 
 ---
 
