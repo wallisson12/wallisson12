@@ -42,7 +42,6 @@ Também tenho interesse na integração entre software e hardware, especialmente
 ![MySQL](https://img.shields.io/badge/MySQL-1B4332?style=for-the-badge&logo=mysql&logoColor=39D98A)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1B4332?style=for-the-badge&logo=postgresql&logoColor=39D98A)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-1B4332?style=for-the-badge&logo=microsoftsqlserver&logoColor=39D98A)
-![Oracle](https://img.shields.io/badge/Oracle-1B4332?style=for-the-badge&logo=oracle&logoColor=39D98A)
 
 ### Arquitetura e Ferramentas
 
