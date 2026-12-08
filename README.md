@@ -119,7 +119,7 @@ Aplicação web para gerenciamento de usuários e tarefas, com foco na organiza�
 ![Docker](https://img.shields.io/badge/Docker-145A32?style=flat-square&logo=docker&logoColor=E8FFF1)
 ![ESP32](https://img.shields.io/badge/ESP32-145A32?style=flat-square&logo=espressif&logoColor=E8FFF1)
 
-![Status](https://img.shields.io/badge/STATUS-EM_DESENVOLVIMENTO-39D98A?style=flat-square&labelColor=0B1F17)
+<img src="readme-kit/assets/status-dev.svg" alt="Status: em desenvolvimento" height="24">
 
 </div>
 
