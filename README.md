@@ -76,7 +76,7 @@ Também tenho interesse na integração entre software e hardware, especialmente
 <tr>
 <td width="50%" valign="top">
 
-<img src="readme-kit/assets/taskyflow.svg" alt="Arquitetura do TaskyFlow" width="100%">
+<img src="readme-kit/assets/taskyflow.svg" alt="Quadro kanban do TaskyFlow" width="100%">
 
 <div align="center">
 
@@ -107,27 +107,55 @@ Aplicação web para gerenciamento de usuários e tarefas, com foco na organiza�
 </td>
 <td width="50%" valign="top">
 
-<img src="readme-kit/assets/games.svg" alt="Cena de jogo feita em Unity" width="100%">
+<img src="readme-kit/assets/sensorhub.svg" alt="ESP32 enviando leituras para um dashboard com gráfico e alerta" width="100%">
 
 <div align="center">
+
+### SensorHub
+
+![PHP](https://img.shields.io/badge/PHP-145A32?style=flat-square&logo=php&logoColor=E8FFF1)
+![Laravel](https://img.shields.io/badge/Laravel-145A32?style=flat-square&logo=laravel&logoColor=E8FFF1)
+![MySQL](https://img.shields.io/badge/MySQL-145A32?style=flat-square&logo=mysql&logoColor=E8FFF1)
+![Docker](https://img.shields.io/badge/Docker-145A32?style=flat-square&logo=docker&logoColor=E8FFF1)
+![ESP32](https://img.shields.io/badge/ESP32-145A32?style=flat-square&logo=espressif&logoColor=E8FFF1)
+
+![Status](https://img.shields.io/badge/STATUS-EM_DESENVOLVIMENTO-39D98A?style=flat-square&labelColor=0B1F17)
+
+</div>
+
+**Plataforma de Monitoramento IoT**
+
+Sensores ESP32 enviam leituras de temperatura e umidade para uma API Laravel, e um dashboard mostra o histórico, o status dos dispositivos e os alertas.
+
+- API REST para receber leituras, com token por dispositivo.
+- Histórico com agregação (bruto, 5 min, 1 hora e 1 dia).
+- Alertas por e-mail com regras e cooldown, processados em fila.
+- Detecção de dispositivo offline por tarefas agendadas.
+- Ambiente Docker com Nginx, PHP-FPM, MySQL, Redis e Mailpit.
+
+<div align="center">
+
+[![Ver repositório](https://img.shields.io/badge/VER_PROJETO-39D98A?style=for-the-badge&logo=github&logoColor=071D16)](https://github.com/wallisson12/SensorHub)
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<div align="center">
+
+<img src="readme-kit/assets/games.svg" alt="Cena de jogo feita em Unity" width="50%">
 
 ### Desenvolvimento de Jogos
 
 ![C Sharp](https://img.shields.io/badge/C%23-145A32?style=flat-square&logo=csharp&logoColor=E8FFF1)
 ![Unity](https://img.shields.io/badge/Unity-145A32?style=flat-square&logo=unity&logoColor=E8FFF1)
 
-</div>
-
 **Projetos com Unity e C#**
 
 Projetos pessoais de desenvolvimento de jogos, explorando programação, mecânicas, lógica de jogo, organização de código e efeitos visuais.
-
-- Desenvolvimento de mecânicas e sistemas de jogo.
-- Programação com C#.
-- Implementação de funcionalidades e interações.
-- Exploração de efeitos visuais e experiência do jogador.
-
-<div align="center">
 
 [![Ver projetos](https://img.shields.io/badge/VER_PROJETOS-39D98A?style=for-the-badge&logo=itchdotio&logoColor=071D16)](https://wallisson-de-jesus.itch.io/)
 
